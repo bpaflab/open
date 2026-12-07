@@ -2,7 +2,7 @@
 
 **Laboratory location:** Level 2, 75 Talavera Road, Macquarie University
 
-**Document version:** 4.1
+**Document version:** 4.2
 
 **Date:** 7th December, 2026
 
@@ -45,59 +45,64 @@
 
 **Investigator:** Macquarie University staff or student, or visiting personnel, who are involved in conducting a study.
 
-|------|--------------------------------------------|
-| <img src='images/icon_biohazard.png' alt='biohazard' width='60' />     | Be aware of **biohazards**. Double contained equipment that may have come into contact with blood may be temporarily stored in the laboratory before transport to PC2 environment. |
-|<img src='images/icon_biohazard.png' alt='biohazard' width='60' />      | Be aware that there may be an **increased risk of contracting vaccine-preventable diseases**. |
+|                                                                                      |                                                                                                                                                                                                                                                                                                                                                 |
+| ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <img src='images/icon_biohazard.png' alt='biohazard' width='60' />                   | Be aware of **biohazards**. Double contained equipment that may have come into contact with blood may be temporarily stored in the laboratory before transport to PC2 environment.                                                                                                                                                              |
+| <img src='images/icon_biohazard.png' alt='biohazard' width='60' />                   | Be aware that there may be an **increased risk of contracting vaccine-preventable diseases**.                                                                                                                                                                                                                                                   |
 | <img src='images/icon_manualhandling.png' alt='manual handling hazard' width='60' /> | Be aware of **manual handling risks** in moving benchtop equipment to set up studies.<br>Be aware of risk of **muscle strain / repetitive strain injury** due to sustained periods in a posture to take measurements or enter data.<br>Be aware of **musculoskeletal injury risk** if a participant faints, and you should need to assist them. |
-| <img src='images/icon_sharpsinjury.png' alt='sharps injury' width='60' /> | Be aware of possibility of **needlestick injury** from microneurography needles. |
-| <img src='images/icon_firehazard.png' alt='fire hazard' width='60' /> | Be aware of the presence of **flammable materials**, including ethanol. |
-| <img src='images/icon_poison.png' alt='toxix material' width='60' /> | Be aware of presence of **toxic materials**, including disinfectants. |
-| <img src='images/icon_attention.png' alt='attention' width='60' /> | Be aware of possibility of **physical injury** from potentially violent study participants. |
+| <img src='images/icon_sharpsinjury.png' alt='sharps injury' width='60' />            | Be aware of possibility of **needlestick injury** from microneurography needles.                                                                                                                                                                                                                                                                |
+| <img src='images/icon_firehazard.png' alt='fire hazard' width='60' />                | Be aware of the presence of **flammable materials**, including ethanol.                                                                                                                                                                                                                                                                         |
+| <img src='images/icon_poison.png' alt='toxix material' width='60' />                 | Be aware of presence of **toxic materials**, including disinfectants.                                                                                                                                                                                                                                                                           |
+| <img src='images/icon_attention.png' alt='attention' width='60' />                   | Be aware of possibility of **physical injury** from potentially violent study participants.                                                                                                                                                                                                                                                     |
 
 ### Hazards for participants
 
 **Participant:** Study participant or patient attending the Blood Pressure and Arterial Function Laboratory.
 
-|------|----------------------------------------------------------------------------------------|
-| <img src='images/icon_firstaid.png' alt='first aid' width='60' /> | **Fainting or feeling unwell** due to transient cardiovascular changes and challenges. |
-| <img src='images/icon_firstaid.png' alt='first aid' width='60' /> | **Cardiovascular event** such as stroke or heart attack.                               |
-| <img src='images/icon_firstaid.png' alt='first aid' width='60' /> | **Misdiagnosis** of participants through inaccurate measurement.                       |
+|                                                                    |                                                                                        |
+| ------------------------------------------------------------------ | -------------------------------------------------------------------------------------- |
+| <img src='images/icon_firstaid.png' alt='first aid' width='60' />  | **Fainting or feeling unwell** due to transient cardiovascular changes and challenges. |
+| <img src='images/icon_firstaid.png' alt='first aid' width='60' />  | **Cardiovascular event** such as stroke or heart attack.                               |
+| <img src='images/icon_firstaid.png' alt='first aid' width='60' />  | **Misdiagnosis** of participants through inaccurate measurement.                       |
 | <img src='images/icon_biohazard.png' alt='biohazard' width='60' /> | **Infection** from microneurography needles.                                           |
 
 ### Hazards for both investigators and participants
 
-|------|-----------------------------------------------------------------------------------------|
-| <img src='images/icon_biohazard.png' alt='biohazard' width='60' /> | **Methicillin-resistant staphylococcus aureus (MRSA)** infection.                       |
-| <img src='images/icon_electricity.png' alt='electricity hazard' width='60' /> | **Electric shock or electrocution** by faulty equipment.
+|                                                                               |                                                                   |
+| ----------------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| <img src='images/icon_biohazard.png' alt='biohazard' width='60' />            | **Methicillin-resistant staphylococcus aureus (MRSA)** infection. |
+| <img src='images/icon_electricity.png' alt='electricity hazard' width='60' /> | **Electric shock or electrocution** by faulty equipment.          |
 
 ## Personal proective equipment required
-|------|-----------------------------------------------------------------------------------------|
-| <img src='images/icon_gloves.png' alt='gloves' width='60' /> | **Gloves** when handling disinfectants or potentially biohazardous material.            |
+
+|                                                              |                                                                              |
+| ------------------------------------------------------------ | ---------------------------------------------------------------------------- |
+| <img src='images/icon_gloves.png' alt='gloves' width='60' /> | **Gloves** when handling disinfectants or potentially biohazardous material. |
 
 ## Training required for inependent work
-| Delivery          | Training | Training location |
-|-------------------|----------|-------------------|
-| Read              | This document (SWI-002 Safe working in the Blood Pressure and Arterial Function (BPAF) Laboratory) | - |
-| On-line module    | Macquarie University Health and Safety Induction (renewal every 2 years) | For students: [iLearn](https://ilearn.mq.edu.au/course/view.php?id=55543)<br>For staff: [WorkDay](https://mq.okta.com/app/workday/exk9ip3npsNzgMgOl2p7/sso/saml) |
-| On-line module    | Hazardous chemicals | For students: [iLearn](https://ilearn.mq.edu.au/course/view.php?id=55543)<br>For staff: [WorkDay](https://mq.okta.com/app/workday/exk9ip3npsNzgMgOl2p7/sso/saml) |
-| On-line module    | Privacy in practice (renewal every 2 years) | For students: ?<br>For staff: [WorkDay](https://mq.okta.com/app/workday/exk9ip3npsNzgMgOl2p7/sso/saml) |
-| On-line module    | Biosafety Awareness | or students: [iLearn](https://ilearn.mq.edu.au/course/view.php?id=55543)<br>For staff: [WorkDay](https://mq.okta.com/app/workday/exk9ip3npsNzgMgOl2p7/sso/saml) |
-| On-line module    | Hand Hygiene Australia Medical Module (training to be renewed annually) | http://nhhi.southrock.com/  |
-| Read              | Macquarie University Hospital Policy “Clinical Observations and Deteriorating Patient Policy” | [Appendix A](AppendixA_Clinical_Observations_and_Deteriorating_Patient_Policy.pdf)
-| Read              | Macquarie University Hospital Policy “Chest Pain Management Policy” | [Appendix B](AppendixB_Chest_Pain_Management_Policy.pdf) |
-| Read              | Macquarie University Hospital Safe Work Instruction (SWI WHS-P201) “Assisting a falling or fallen patient” | [Appendix C](AppendixC_Assisting_a_falling_or_fallen_patient.pdf) |
-| Read / Course attendance | Read DRSABCD action plan. It is recommended that investigators should complete basic first aid and/or CPR training. | [Appendix D](AppendixD_drsabcd_action_plan.pdf) |
-| Read              | Safety Data Sheet (SDS) for any materials you may use. | [Appendix G](AppendixG_SDS_ethanol_80pct_vv.pdf), [H](AppendixH_SDS_Milton_Solution.pdf), [I](AppendixI_SDS_Ultrasound_gel_Othersonic.pdf) |
-| On-job training   <td colspan=2> Microneurography should only be conducted by investigators who have had extensive (minimum supervised training with 10 participants) training under someone who themselves has had extensive training in the procedure. |
+| Delivery                 | Training                                                                                                                                                                                                                | Training location                                                                                                                                                |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Read                     | This document (SWI-002 Safe working in the Blood Pressure and Arterial Function (BPAF) Laboratory)                                                                                                                      | -                                                                                                                                                                |
+| On-line module           | Macquarie University Health and Safety Induction (renewal every 2 years)                                                                                                                                                | For students: [iLearn](https://ilearn.mq.edu.au/course/view.php?id=55543)<br>For staff: [WorkDay](https://mq.okta.com/app/workday/exk9ip3npsNzgMgOl2p7/sso/saml) |
+| On-line module           | Hazardous chemicals                                                                                                                                                                                                     | For students: [iLearn](https://ilearn.mq.edu.au/course/view.php?id=55543)<br>For staff: [WorkDay](https://mq.okta.com/app/workday/exk9ip3npsNzgMgOl2p7/sso/saml) |
+| On-line module           | Privacy in practice (renewal every 2 years)                                                                                                                                                                             | For students: ?<br>For staff: [WorkDay](https://mq.okta.com/app/workday/exk9ip3npsNzgMgOl2p7/sso/saml)                                                           |
+| On-line module           | Biosafety Awareness                                                                                                                                                                                                     | or students: [iLearn](https://ilearn.mq.edu.au/course/view.php?id=55543)<br>For staff: [WorkDay](https://mq.okta.com/app/workday/exk9ip3npsNzgMgOl2p7/sso/saml)  |
+| On-line module           | Hand Hygiene Australia Medical Module (training to be renewed annually)                                                                                                                                                 | http://nhhi.southrock.com/                                                                                                                                       |
+| Read                     | Macquarie University Hospital Policy “Clinical Observations and Deteriorating Patient Policy”                                                                                                                           | [Appendix A](AppendixA_Clinical_Observations_and_Deteriorating_Patient_Policy.pdf)                                                                               |
+| Read                     | Macquarie University Hospital Policy “Chest Pain Management Policy”                                                                                                                                                     | [Appendix B](AppendixB_Chest_Pain_Management_Policy.pdf)                                                                                                         |
+| Read                     | Macquarie University Hospital Safe Work Instruction (SWI WHS-P201) “Assisting a falling or fallen patient”                                                                                                              | [Appendix C](AppendixC_Assisting_a_falling_or_fallen_patient.pdf)                                                                                                |
+| Read / Course attendance | Read DRSABCD action plan. It is recommended that investigators should complete basic first aid and/or CPR training.                                                                                                     | [Appendix D](AppendixD_drsabcd_action_plan.pdf)                                                                                                                  |
+| Read                     | Safety Data Sheet (SDS) for any materials you may use.                                                                                                                                                                  | [Appendix G](AppendixG_SDS_ethanol_80pct_vv.pdf), [H](AppendixH_SDS_Milton_Solution.pdf), [I](AppendixI_SDS_Ultrasound_gel_Othersonic.pdf)                       |
+| On-job training          | Microneurography should only be conducted by investigators who have had extensive (minimum supervised training with 10 participants) training under someone who themselves has had extensive training in the procedure. |                                                                                                                                                                  |
 
 ## Training required to work under *continual* supervision of trained personnel
 
-| Delivery          | Training | Training location |
-|-------------------|----------|-------------------|
-| Read              | This document (SWI-002 Safe working in the Blood Pressure and Arterial Function (BPAF) Laboratory) | - |
-| On-line module    | Health and Safety Induction for Macquarie University (iLearn) or<br>Work Health and Safety Essentials at Macquarie University (Workday)<br>(renewal every 2 years) | For students: [iLearn](https://ilearn.mq.edu.au/course/view.php?id=55543)<br>For staff: [WorkDay](https://wd3.myworkday.com/mq/learning/course/ee52185fb8a10159b9aae37506032db0?type=9882927d138b100019b928e75843018d&record=0113d028bbcb1001c21e5e0534940000&metadataEntryPoint=%2Fmq%2Flearning%2Fdiscover) |
-| On-line module    | Privacy in practice (renewal every 2 years) | For students: <br>For staff: [WorkDay](https://wd3.myworkday.com/mq/learning/course/ee52185fb8a101321f44eb7506033fb0?type=9882927d138b100019b928e75843018d&record=336e67c81bf71001bffd46e7341d0000&metadataEntryPoint=%2Fmq%2Flearning%2Fdiscover) |
-| On-line module    | Hand Hygiene Australia Medical Module (training to be renewed annually) | http://nhhi.southrock.com/  |
+| Delivery       | Training                                                                                                                                                           | Training location                                                                                                                                                                                                                                                                                             |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Read           | This document (SWI-002 Safe working in the Blood Pressure and Arterial Function (BPAF) Laboratory)                                                                 | -                                                                                                                                                                                                                                                                                                             |
+| On-line module | Health and Safety Induction for Macquarie University (iLearn) or<br>Work Health and Safety Essentials at Macquarie University (Workday)<br>(renewal every 2 years) | For students: [iLearn](https://ilearn.mq.edu.au/course/view.php?id=55543)<br>For staff: [WorkDay](https://wd3.myworkday.com/mq/learning/course/ee52185fb8a10159b9aae37506032db0?type=9882927d138b100019b928e75843018d&record=0113d028bbcb1001c21e5e0534940000&metadataEntryPoint=%2Fmq%2Flearning%2Fdiscover) |
+| On-line module | Privacy in practice (renewal every 2 years)                                                                                                                        | For students: <br>For staff: [WorkDay](https://wd3.myworkday.com/mq/learning/course/ee52185fb8a101321f44eb7506033fb0?type=9882927d138b100019b928e75843018d&record=336e67c81bf71001bffd46e7341d0000&metadataEntryPoint=%2Fmq%2Flearning%2Fdiscover)                                                            |
+| On-line module | Hand Hygiene Australia Medical Module (training to be renewed annually)                                                                                            | http://nhhi.southrock.com/                                                                                                                                                                                                                                                                                    |
 
 ## Immunisation
 
@@ -141,17 +146,19 @@ If an investigator is to be involved in a study where the participants are, or m
 ## Emergency procedures
 
 ### Emergency contacts
-|-------------------------------------|-------------------------------------------|
-| MQ Health security                  |	x9999 or 9812 3403 |
-| Chiropractic clinic staff           |	x1350 or 9850 1350 or walk to front desk  |
-| Laboratory supervisor – Mark Butlin |	x2748 or 0422 908 895                     |
+
+|                                     |                                          |
+| ----------------------------------- | ---------------------------------------- |
+| MQ Health security                  | x9999 or 9812 3403                       |
+| Chiropractic clinic staff           | x1350 or 9850 1350 or walk to front desk |
+| Laboratory supervisor – Mark Butlin | x2748 or 0422 908 895                    |
 
 ### Location of first aid equipment
-|----------------|------------------------------------------------|
-| First Aid      | In the Chiropractic Supervisors Clinic office  |
-| Defibrillator  | Outside Chiropractic Clinic entry door         |
 
-<img src='images/Safety_diagram.jpg' align='left' width='25%'>
+|               |                                               |                                                                |
+| ------------- | --------------------------------------------- | -------------------------------------------------------------- |
+| First Aid     | In the Chiropractic Supervisors Clinic office | <img src='images/defibrillator.jpg' align='left' width='25%'>  |
+| Defibrillator | Outside Chiropractic Clinic entry door        | <img src='images/Safety_diagram.jpg' align='left' width='25%'> |
 
 ### Severe cardiovascular events (e.g., stroke, heart attack)
 
@@ -206,34 +213,34 @@ Suggestions on how to manage aggressive behaviours are provided in [Appendix F](
 
 ## Other related procedures and supporting documents
 
-| Appendix | Title |
-|----------|-------|
-| A	| Macquarie University Hospital Policy “[Clinical Observations and Deteriorating Patient Policy](AppendixA_Clinical_Observations_and_Deteriorating_Patient_Policy.pdf)”
-| B	| [Chest Pain Management Policy](AppendixB_Chest_Pain_Management_Policy.pdf)
-| C | Macquarie University Hospital Safe Work Instruction (SWI) Number WHS-P201 “[Assisting a falling or fallen patient](AppendixC_Assisting_a_falling_or_fallen_patient.pdf)”
-| D | [DRSABCD action plan (St John Ambulance Australia)](https://www.stjohnnsw.com.au/drsabcd-action-plan/). Also on display in room.
-| E | [Cleaning and Sterilization of Microelectrodes](AppendixE_research_electrode_cleaning_sterilization.pdf) |
-| F | Fact Sheet – Tips on how to manage aggressive behaviour https://wiki.mq.edu.au/display/healthandsafety/Fact+Sheet+Managing+Aggressive+Behaviour
-| G | [SDS ethanol 80% v/v](AppendixG_SDS_ethanol_80pct_vv.pdf). Also in SDS folder in room.
-| H | [SDS Milton antibacterial solution](AppendixH_SDS_Milton_Solution.pdf). Also in SDS folder in room.
-| I | [SDS ultrasound gel](AppendixI_SDS_Ultrasound_gel_Othersonic.pdf). Also in SDS folder in room.
-| - | Macquarie University [Immunisation Policy](https://policies.mq.edu.au/document/view.php?id=78)
-| - | Macquarie University [Children at Macquarie University Procedures](https://policies.mq.edu.au/document/view.php?id=25)
-| - |	Matsuo M, Oie S, Furukawa H. Contamination of blood pressure cuffs by methicillin-resistant Staphylococcusaureus and preventive measures. Ir J Med Sci. 2013 Dec;182(4):707-9. doi: [10.1007/s11845-013-0961-7](https://doi.org/10.1007/s11845-013-0961-7) |
+| Appendix | Title                                                                                                                                                                                                                                                      |
+| -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A        | Macquarie University Hospital Policy “[Clinical Observations and Deteriorating Patient Policy](AppendixA_Clinical_Observations_and_Deteriorating_Patient_Policy.pdf)”                                                                                      |
+| B        | [Chest Pain Management Policy](AppendixB_Chest_Pain_Management_Policy.pdf)                                                                                                                                                                                 |
+| C        | Macquarie University Hospital Safe Work Instruction (SWI) Number WHS-P201 “[Assisting a falling or fallen patient](AppendixC_Assisting_a_falling_or_fallen_patient.pdf)”                                                                                   |
+| D        | [DRSABCD action plan (St John Ambulance Australia)](https://www.stjohnnsw.com.au/drsabcd-action-plan/). Also on display in room.                                                                                                                           |
+| E        | [Cleaning and Sterilization of Microelectrodes](AppendixE_research_electrode_cleaning_sterilization.pdf)                                                                                                                                                   |
+| F        | Fact Sheet – Tips on how to manage aggressive behaviour https://wiki.mq.edu.au/display/healthandsafety/Fact+Sheet+Managing+Aggressive+Behaviour                                                                                                            |
+| G        | [SDS ethanol 80% v/v](AppendixG_SDS_ethanol_80pct_vv.pdf). Also in SDS folder in room.                                                                                                                                                                     |
+| H        | [SDS Milton antibacterial solution](AppendixH_SDS_Milton_Solution.pdf). Also in SDS folder in room.                                                                                                                                                        |
+| I        | [SDS ultrasound gel](AppendixI_SDS_Ultrasound_gel_Othersonic.pdf). Also in SDS folder in room.                                                                                                                                                             |
+| -        | Macquarie University [Immunisation Policy](https://policies.mq.edu.au/document/view.php?id=78)                                                                                                                                                             |
+| -        | Macquarie University [Children at Macquarie University Procedures](https://policies.mq.edu.au/document/view.php?id=25)                                                                                                                                     |
+| -        | Matsuo M, Oie S, Furukawa H. Contamination of blood pressure cuffs by methicillin-resistant Staphylococcusaureus and preventive measures. Ir J Med Sci. 2013 Dec;182(4):707-9. doi: [10.1007/s11845-013-0961-7](https://doi.org/10.1007/s11845-013-0961-7) |
 
 
 
 ## Consultation
 
 | Name / Position                                         | Date               |
-|---------------------------------------------------------|--------------------|
+| ------------------------------------------------------- | ------------------ |
 | James Cox (Senior Research Coordinator)                 | 7th December 2026  |
 | Mark Butlin (Associate Professor)                       | 9th November 2026  |
 | Mark Butlin (Senior Lecturer)                           | 24th February 2022 |
-| Mark Butlin (Senior Lecturer)                           | 17th July 2020 |
-| Isabella Tan (Research Associate)                       | 20th July 2020 |
-| Karen Peebles (Senior Lecturer)                         | 20th July 2020 |
-| Tina McDonald (Health and Safety - Risk Assurance Team) | 13th June 2019 |
+| Mark Butlin (Senior Lecturer)                           | 17th July 2020     |
+| Isabella Tan (Research Associate)                       | 20th July 2020     |
+| Karen Peebles (Senior Lecturer)                         | 20th July 2020     |
+| Tina McDonald (Health and Safety - Risk Assurance Team) | 13th June 2019     |
 
 **Approved by:** Mark Butlin
 
@@ -242,11 +249,13 @@ Suggestions on how to manage aggressive behaviours are provided in [Appendix F](
 **Review date [5 years]:** 8th November 2031 or review following any incident, accident or near-miss, or the system has been identified as not effective; if adopted by a new work group; if the equipment is relocated, updated or replaced, or if there has been an industry product safety alert involving all or part of the process components.
 
 ### Historical notes
-| Version and Date | Author Name/Position | Reason for review |
-|------------------|----------------------|-------------------|
-| Version 4.1; 7th December 2026 | James Cox (Senior Research Coordinator) | •	Minor changes and inclusion of the first aid location(s). |
-| Version 4; 8th November 2026 | Mark Butlin (Associate Professor) | •	Updates to reflect laboratory moved location to Level 2, 75 Talavera Rd.<br>•	Updating web links. |
-| Version 3.1; 24th February 2022 | Mark Butlin (Senior Lecturer) | •	Updating web links. |
-| Version 3; 8th February 2021    | Mark Butlin (Senior Lecturer) | •	Refurbished physical space (smaller room, different layout).<br>Updated policy and procedure documents.<br>•	Updated severe cardiovascular event (e.g. stroke, heart attack) to be consistent with updated policy and procedure documents.<br>•	Added chest pain section to be consistent with updated policy and procedure documents.<br>•	Added section for training of personnel acting under continual supervision. |
-| Version 2; 21st June 2019       |	Mark Butlin (Senior Lecturer) |	•	Incident – study participant fainted.<br>•	Lab moved to new location.<br>•	Document overdue for review. |
-| Version 1; 14th August 2012     |	Mark Butlin (Research Associate) | Titled “Non invasive blood pressure, cardiovascular pulse detection, and  electrocardiogram measurement in humans” |
+
+| Version and Date                | Author Name/Position                    | Reason for review                                                                                                                                                                                                                                                                                                                                                                                                         |
+| ------------------------------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Version 4.2; 7th December 2026  | Mark Butlin (Associate Professor)       | •	Formatting issues addressed.                                                                                                                                                                                                                                                                                                                                                                                            |
+| Version 4.1; 7th December 2026  | James Cox (Senior Research Coordinator) | •	Minor changes and inclusion of the first aid location(s).                                                                                                                                                                                                                                                                                                                                                               |
+| Version 4; 8th November 2026    | Mark Butlin (Associate Professor)       | •	Updates to reflect laboratory moved location to Level 2, 75 Talavera Rd.<br>•	Updating web links.                                                                                                                                                                                                                                                                                                                       |
+| Version 3.1; 24th February 2022 | Mark Butlin (Senior Lecturer)           | •	Updating web links.                                                                                                                                                                                                                                                                                                                                                                                                     |
+| Version 3; 8th February 2021    | Mark Butlin (Senior Lecturer)           | •	Refurbished physical space (smaller room, different layout).<br>Updated policy and procedure documents.<br>•	Updated severe cardiovascular event (e.g. stroke, heart attack) to be consistent with updated policy and procedure documents.<br>•	Added chest pain section to be consistent with updated policy and procedure documents.<br>•	Added section for training of personnel acting under continual supervision. |
+| Version 2; 21st June 2019       | Mark Butlin (Senior Lecturer)           | •	Incident – study participant fainted.<br>•	Lab moved to new location.<br>•	Document overdue for review.                                                                                                                                                                                                                                                                                                                 |
+| Version 1; 14th August 2012     | Mark Butlin (Research Associate)        | Titled “Non invasive blood pressure, cardiovascular pulse detection, and  electrocardiogram measurement in humans”                                                                                                                                                                                                                                                                                                        |
