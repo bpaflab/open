@@ -157,8 +157,8 @@ If an investigator is to be involved in a study where the participants are, or m
 
 |               |                                               |                                                                |
 | ------------- | --------------------------------------------- | -------------------------------------------------------------- |
-| First Aid     | In the Chiropractic Supervisors Clinic office | <img src='images/defibrillator.jpg' align='left' width='25%'>  |
-| Defibrillator | Outside Chiropractic Clinic entry door        | <img src='images/Safety_diagram.jpg' align='left' width='25%'> |
+| First Aid     | In the Chiropractic Supervisors Clinic office | <img src='images/Safety_diagram.jpg' align='left' width='25%'>  |
+| Defibrillator | Outside Chiropractic Clinic entry door        | <img src='images/defibrillator.jpg' align='left' width='25%'> |
 
 ### Severe cardiovascular events (e.g., stroke, heart attack)
 
