@@ -2,9 +2,9 @@
 
 **Laboratory location:** Level 2, 75 Talavera Road, Macquarie University
 
-**Document version:** 4.0
+**Document version:** 4.1
 
-**Date:** 9th November 2026
+**Date:** 7th December, 2026
 
 **Contact:** Mark Butlin
 
@@ -14,8 +14,8 @@
     - [Hazards for investigators](#hazards-for-investigators)
     - [Hazards for participants](#hazards-for-participants)
     - [Hazards for both investigators and participants](#hazards-for-both-investigators-and-participants)
-  - [Personal proective equipment required](#personal-proective-equipment-required)
-  - [Training required for inependent work](#training-required-for-inependent-work)
+  - [Personal protective equipment required](#personal-protective-equipment-required)
+  - [Training required for independent work](#training-required-for-independent-work)
   - [Training required to work under *continual* supervision of trained personnel](#training-required-to-work-under-continual-supervision-of-trained-personnel)
   - [Immunisation](#immunisation)
   - [Notes on specific procedures](#notes-on-specific-procedures)
@@ -43,9 +43,8 @@
 
 ### Hazards for investigators
 
-**investigator:** Macquarie University staff or student, or visiting personnel, who are involved in conducting a study.
+**Investigator:** Macquarie University staff or student, or visiting personnel, who are involved in conducting a study.
 
-|      |                                            |
 |------|--------------------------------------------|
 | <img src='images/icon_biohazard.png' alt='biohazard' width='60' />     | Be aware of **biohazards**. Double contained equipment that may have come into contact with blood may be temporarily stored in the laboratory before transport to PC2 environment. |
 |<img src='images/icon_biohazard.png' alt='biohazard' width='60' />      | Be aware that there may be an **increased risk of contracting vaccine-preventable diseases**. |
@@ -59,7 +58,6 @@
 
 **Participant:** Study participant or patient attending the Blood Pressure and Arterial Function Laboratory.
 
-|      |                                             |
 |------|----------------------------------------------------------------------------------------|
 | <img src='images/icon_firstaid.png' alt='first aid' width='60' /> | **Fainting or feeling unwell** due to transient cardiovascular changes and challenges. |
 | <img src='images/icon_firstaid.png' alt='first aid' width='60' /> | **Cardiovascular event** such as stroke or heart attack.                               |
@@ -68,13 +66,11 @@
 
 ### Hazards for both investigators and participants
 
-|      |                                             |
 |------|-----------------------------------------------------------------------------------------|
 | <img src='images/icon_biohazard.png' alt='biohazard' width='60' /> | **Methicillin-resistant staphylococcus aureus (MRSA)** infection.                       |
 | <img src='images/icon_electricity.png' alt='electricity hazard' width='60' /> | **Electric shock or electrocution** by faulty equipment.
 
 ## Personal proective equipment required
-|      |                                             |
 |------|-----------------------------------------------------------------------------------------|
 | <img src='images/icon_gloves.png' alt='gloves' width='60' /> | **Gloves** when handling disinfectants or potentially biohazardous material.            |
 
@@ -91,7 +87,7 @@
 | Read              | Macquarie University Hospital Policy “Chest Pain Management Policy” | [Appendix B](AppendixB_Chest_Pain_Management_Policy.pdf) |
 | Read              | Macquarie University Hospital Safe Work Instruction (SWI WHS-P201) “Assisting a falling or fallen patient” | [Appendix C](AppendixC_Assisting_a_falling_or_fallen_patient.pdf) |
 | Read / Course attendance | Read DRSABCD action plan. It is recommended that investigators should complete basic first aid and/or CPR training. | [Appendix D](AppendixD_drsabcd_action_plan.pdf) |
-| Read              | Safety Data Sheet (SDS) for any material[s you may use. | [Appendix G](AppendixG_SDS_ethanol_80pct_vv.pdf), [H](AppendixH_SDS_Milton_Solution.pdf), [I](AppendixI_SDS_Ultrasound_gel_Othersonic.pdf) |
+| Read              | Safety Data Sheet (SDS) for any materials you may use. | [Appendix G](AppendixG_SDS_ethanol_80pct_vv.pdf), [H](AppendixH_SDS_Milton_Solution.pdf), [I](AppendixI_SDS_Ultrasound_gel_Othersonic.pdf) |
 | On-job training   <td colspan=2> Microneurography should only be conducted by investigators who have had extensive (minimum supervised training with 10 participants) training under someone who themselves has had extensive training in the procedure. |
 
 ## Training required to work under *continual* supervision of trained personnel
@@ -115,13 +111,15 @@ Activities conducted in the Blood Pressure and Arterial Function Laboratory fall
 
 1.	**Locate the SDS folder** and other documents/posters in the room that may be required in case of emergency.
 2.	**Ensure the area around where the participant will be positioned is clear.**
-3.	Perform a **visual check of electrical equipment cords** for fraying/damage before use. Check the review date on the sticker is within past 12 months. If an issue is noted, tag the item for inspection and not for use, and report for maintenance review via the [property service request system](https://mqoutlook.sharepoint.com/sites/mq-room-bookings-and-property-services). 
+3.	Perform a **visual check of electrical equipment cords** for fraying/damage before use. Check the review date on the sticker is within past 12 months. If an issue is noted, tag the item for inspection and not for use, and report for maintenance review via the [property service request system](https://mqoutlook.sharepoint.com/sites/mq-room-bookings-and-property-services).
+4.	Perform hand hygiene (alcohol-based hand rub, or soap and water if hands are visibly soiled) immediately before touching the participant or attaching any equipment.
 
 ### After any experiment or measures
 
 1.	**Wipe down any surface that has come into contact with the participant’s skin with 80% vol/vol ethanol.** This includes the inner surface of blood pressure cuffs.
 2.	**Use disinfectant to soak any apparatus that has conducted the participants breath.** Consult disinfectant instructions for effective use. Consult the disinfectant SDS and use gloves if skin contact may cause irritation.
-3.	**Tidy room.** The Blood Pressure and Arterial Function Laboratory is visited by members of the public and should always be clean and tidy. **This is also a safety issue** as a clear working area is easier to navigate in case of emergency.
+3.	**Tidy room.** The Blood Pressure and Arterial Function Laboratory is visited by members of the public and should always be clean and tidy. **This is also a safety issue** as a clear working area prevents injuries and is easier to navigate in case of emergency.
+4.	Perform hand hygiene immediately after removing equipment from the participant, after removing gloves, and again after cleaning surfaces and apparatus.
 
 ### Ultrasonography
 - Always write the date of opening on the ultrasound gel bottle.
@@ -143,17 +141,17 @@ If an investigator is to be involved in a study where the participants are, or m
 ## Emergency procedures
 
 ### Emergency contacts
-|                                     |                                           |
 |-------------------------------------|-------------------------------------------|
 | MQ Health security                  |	x9999 or 9812 3403 |
 | Chiropractic clinic staff           |	x1350 or 9850 1350 or walk to front desk  |
 | Laboratory supervisor – Mark Butlin |	x2748 or 0422 908 895                     |
 
 ### Location of first aid equipment
-|                |                                                |
 |----------------|------------------------------------------------|
-| Defibrillator  | Outside Chiropractic Clinic entry door<br><img src='images/defibrillator.jpg' align='left' width='25%'>                                               |
-<!-- | First aid box  |                                                | -->
+| First Aid      | In the Chiropractic Supervisors Clinic office  |
+| Defibrillator  | Outside Chiropractic Clinic entry door         |
+
+<img src='images/Safety_diagram.jpg' align='left' width='25%'>
 
 ### Severe cardiovascular events (e.g., stroke, heart attack)
 
@@ -229,8 +227,9 @@ Suggestions on how to manage aggressive behaviours are provided in [Appendix F](
 
 | Name / Position                                         | Date               |
 |---------------------------------------------------------|--------------------|
+| James Cox (Senior Research Coordinator)                 | 7th December 2026  |
 | Mark Butlin (Associate Professor)                       | 9th November 2026  |
-| Mark Butlin (Senior Lecturer)                           | 24th Feburary 2022 |
+| Mark Butlin (Senior Lecturer)                           | 24th February 2022 |
 | Mark Butlin (Senior Lecturer)                           | 17th July 2020 |
 | Isabella Tan (Research Associate)                       | 20th July 2020 |
 | Karen Peebles (Senior Lecturer)                         | 20th July 2020 |
@@ -245,6 +244,7 @@ Suggestions on how to manage aggressive behaviours are provided in [Appendix F](
 ### Historical notes
 | Version and Date | Author Name/Position | Reason for review |
 |------------------|----------------------|-------------------|
+| Version 4.1; 7th December 2026 | James Cox (Senior Research Coordinator) | •	Minor changes and inclusion of the first aid location(s). |
 | Version 4; 8th November 2026 | Mark Butlin (Associate Professor) | •	Updates to reflect laboratory moved location to Level 2, 75 Talavera Rd.<br>•	Updating web links. |
 | Version 3.1; 24th February 2022 | Mark Butlin (Senior Lecturer) | •	Updating web links. |
 | Version 3; 8th February 2021    | Mark Butlin (Senior Lecturer) | •	Refurbished physical space (smaller room, different layout).<br>Updated policy and procedure documents.<br>•	Updated severe cardiovascular event (e.g. stroke, heart attack) to be consistent with updated policy and procedure documents.<br>•	Added chest pain section to be consistent with updated policy and procedure documents.<br>•	Added section for training of personnel acting under continual supervision. |
